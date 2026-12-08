@@ -16,6 +16,7 @@ import CreativecloudIcon from '../assets/icons/skills/CreativecloudIcon';
 import GsapIcon from '../assets/icons/skills/GsapIcon';
 import ReactRouterIcon from '../assets/icons/skills/ReactRouterIcon';
 import NextJsIcon from '../assets/icons/skills/NextJsIcon';
+import ClaudeIcon from '../assets/icons/skills/ClaudeIcon';
 
 export type Skill = {
   name: string;
@@ -39,4 +40,5 @@ export const skills: Skill[] = [
   { name: 'Motion', icon: MotionIcon },
   { name: 'GSAP', icon: GsapIcon },
   { name: 'Creative Cloud', icon: CreativecloudIcon },
+  { name: 'Claude Code', icon: ClaudeIcon },
 ];
